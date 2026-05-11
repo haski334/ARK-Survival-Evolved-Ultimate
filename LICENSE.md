@@ -8,9 +8,9 @@
 [![Undetectable](https://img.shields.io/badge/Anti--Ban-100%25_Effective-important?style=for-the-badge)](https://fullsofts.org)
 [![Active](https://img.shields.io/badge/Status-Active_&_Updated-green?style=for-the-badge)](https://fullsofts.org)
 
-## ✨ Premium Features Included
+## ✨ Premium Features Included:
 
-### 🎮 Gameplay Enhancements
+### 🎮 Gameplay Enhancements:
 - **God Mode** - Complete damage immunity
 - **Unlimited Resources** - Instant gathering and infinite items
 - **One-Hit Kill** - Eliminate any creature or player instantly
